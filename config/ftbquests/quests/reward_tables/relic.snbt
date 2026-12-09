@@ -1,0 +1,55 @@
+{
+	id: "06E40C07E40E2247"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ id: "248CC426591DB7DF", item: { count: 1, id: "artifacts:anglers_hat" }, count: 1, weight: 1.0f }
+		{ id: "2E7BD809B40EE7E6", item: { count: 1, id: "artifacts:antidote_vessel" }, count: 1, weight: 1.0f }
+		{ id: "4151B7E6BEA21447", item: { count: 1, id: "artifacts:aqua_dashers" }, count: 1, weight: 1.0f }
+		{ id: "13316C2F662B582B", item: { count: 1, id: "artifacts:bunny_hoppers" }, count: 1, weight: 1.0f }
+		{ id: "7528FB7463C769C1", item: { count: 1, id: "artifacts:charm_of_shrinking" }, count: 1, weight: 1.0f }
+		{ id: "3B9E19E9B8146785", item: { count: 1, id: "artifacts:charm_of_sinking" }, count: 1, weight: 1.0f }
+		{ id: "11BF13E0F08E6562", item: { count: 1, id: "artifacts:chorus_totem" }, count: 1, weight: 1.0f }
+		{ id: "51F1F679CA314754", item: { count: 1, id: "artifacts:cloud_in_a_bottle" }, count: 1, weight: 1.0f }
+		{ id: "1A86F0EA2C7FED03", item: { count: 1, id: "artifacts:cowboy_hat" }, count: 1, weight: 1.0f }
+		{ id: "445BA4E92B9D4F1C", item: { count: 1, id: "artifacts:cross_necklace" }, count: 1, weight: 1.0f }
+		{ id: "3804AB8310F888AF", item: { count: 1, id: "artifacts:crystal_heart" }, count: 1, weight: 1.0f }
+		{ id: "5ADE0C91BECB7543", item: { count: 1, id: "artifacts:digging_claws" }, count: 1, weight: 1.0f }
+		{ id: "00E44DEF07DB92C8", item: { count: 1, id: "artifacts:eternal_steak" }, count: 1, weight: 1.0f }
+		{ id: "052EBBB2D210E6C7", item: { count: 1, id: "artifacts:everlasting_beef" }, count: 1, weight: 1.0f }
+		{ id: "3EEB873135ABDB77", item: { count: 1, id: "artifacts:feral_claws" }, count: 1, weight: 1.0f }
+		{ id: "39D276D1A6B81363", item: { count: 1, id: "artifacts:fire_gauntlet" }, count: 1, weight: 1.0f }
+		{ id: "51A92A42F2C388DF", item: { count: 1, id: "artifacts:flame_pendant" }, count: 1, weight: 1.0f }
+		{ id: "720F9C6988B9CF4D", item: { count: 1, id: "artifacts:flippers" }, count: 1, weight: 1.0f }
+		{ id: "7881019A375FE8F7", item: { count: 1, id: "artifacts:golden_hook" }, count: 1, weight: 1.0f }
+		{ id: "224C3832CD9463F5", item: { count: 1, id: "artifacts:helium_flamingo" }, count: 1, weight: 1.0f }
+		{ id: "479C4AF8B8ED1241", item: { count: 1, id: "artifacts:kitty_slippers" }, count: 1, weight: 1.0f }
+		{ id: "267D492E909DF25C", item: { count: 1, id: "artifacts:lucky_scarf" }, count: 1, weight: 1.0f }
+		{ id: "7ADDEF67E8B6222E", item: { count: 1, id: "artifacts:night_vision_goggles" }, count: 1, weight: 1.0f }
+		{ id: "2C59AEF033BC0231", item: { count: 1, id: "artifacts:novelty_drinking_hat" }, count: 1, weight: 1.0f }
+		{ id: "37EFC3B673AA9EAB", item: { count: 1, id: "artifacts:obsidian_skull" }, count: 1, weight: 1.0f }
+		{ id: "705AD6E410839F17", item: { count: 1, id: "artifacts:onion_ring" }, count: 1, weight: 1.0f }
+		{ id: "537D2D29299163F8", item: { count: 1, id: "artifacts:panic_necklace" }, count: 1, weight: 1.0f }
+		{ id: "720301BE3DDAA5D6", item: { count: 1, id: "artifacts:pickaxe_heater" }, count: 1, weight: 1.0f }
+		{ id: "3BFA34D867E8236C", item: { count: 1, id: "artifacts:plastic_drinking_hat" }, count: 1, weight: 1.0f }
+		{ id: "64866E3D26DDC09A", item: { count: 1, id: "artifacts:pocket_piston" }, count: 1, weight: 1.0f }
+		{ id: "27424FB30789C53B", item: { count: 1, id: "artifacts:power_glove" }, count: 1, weight: 1.0f }
+		{ id: "4B4E48C2213EE9C3", item: { count: 1, id: "artifacts:rooted_boots" }, count: 1, weight: 1.0f }
+		{ id: "5C91569A58AA076E", item: { count: 1, id: "artifacts:running_shoes" }, count: 1, weight: 1.0f }
+		{ id: "62F513AFD71438D8", item: { count: 1, id: "artifacts:scarf_of_invisibility" }, count: 1, weight: 1.0f }
+		{ id: "76714A69E88AA7C8", item: { count: 1, id: "artifacts:shock_pendant" }, count: 1, weight: 1.0f }
+		{ id: "220772C0412FC846", item: { count: 1, id: "artifacts:snorkel" }, count: 1, weight: 1.0f }
+		{ id: "1EB926E0544172D4", item: { count: 1, id: "artifacts:snowshoes" }, count: 1, weight: 1.0f }
+		{ id: "37F02AF4EA121646", item: { count: 1, id: "artifacts:steadfast_spikes" }, count: 1, weight: 1.0f }
+		{ id: "30356E41EA68B008", item: { count: 1, id: "artifacts:strider_shoes" }, count: 1, weight: 1.0f }
+		{ id: "6041E863395BB9E0", item: { count: 1, id: "artifacts:superstitious_hat" }, count: 1, weight: 1.0f }
+		{ id: "4618141546EBE2DA", item: { count: 1, id: "artifacts:thorn_pendant" }, count: 1, weight: 1.0f }
+		{ id: "1ACBFA67CE8C78D8", item: { count: 1, id: "artifacts:umbrella" }, count: 1, weight: 1.0f }
+		{ id: "3B38C017C8A05FDD", item: { count: 1, id: "artifacts:universal_attractor" }, count: 1, weight: 1.0f }
+		{ id: "6E9BB4126F323996", item: { count: 1, id: "artifacts:vampiric_glove" }, count: 1, weight: 1.0f }
+		{ id: "0D0C9177B948A808", item: { count: 1, id: "artifacts:villager_hat" }, count: 1, weight: 1.0f }
+		{ id: "7C5242B8ABB2AE69", item: { count: 1, id: "artifacts:warp_drive" }, count: 1, weight: 1.0f }
+		{ id: "46826368AF27D864", item: { count: 1, id: "artifacts:whoopee_cushion" }, count: 1, weight: 1.0f }
+		{ id: "643C8C0608C9251B", item: { count: 1, id: "artifacts:withered_bracelet" }, count: 1, weight: 1.0f }
+	]
+}

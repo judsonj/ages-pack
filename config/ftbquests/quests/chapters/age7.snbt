@@ -85,7 +85,7 @@
 			shape: "heart"
 			size: 3.0d
 			tasks: [{ id: "5C8946AA79228A39", type: "checkmark" }]
-			rewards: [{ id: "216AE91814E9B694", type: "item", item: { count: 1, id: "kubejs:wonder_trophy" } } { id: "1E80A1815E1DA6D3", type: "item", item: { count: 1, id: "minecraft:firework_rocket" }, count: 16 } { id: "21595D40E158A549", type: "random", table_id: 2893836879149437615L } { id: "7EA5FBDFFB3B7234", type: "xp_levels", xp_levels: 50 }]
+			rewards: [{ id: "216AE91814E9B694", type: "item", item: { count: 1, id: "kubejs:wonder_trophy" } } { id: "1E80A1815E1DA6D3", type: "item", item: { count: 1, id: "minecraft:firework_rocket" }, count: 16 } { id: "21595D40E158A549", type: "random", table_id: 2893836879149437615L } { id: "7EA5FBDFFB3B7234", type: "xp_levels", xp_levels: 50 } { id: "25B564083C5D85B1", type: "random", table_id: 496535086948033095L }]
 		}
 	]
 }

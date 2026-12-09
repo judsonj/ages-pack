@@ -38,7 +38,7 @@ hash = "8d4c466a289a5dac9393f756cb0b5c6e299e0ecc51e4bf4992797afc471d6ca2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/age7.snbt"
-hash = "175c724c61530be442548cbb0b0fd6f5567d67c7a5d3b62f16f7a96b90a6e0bf"
+hash = "a3d6fc29a0d309a0c7dbd7c8524c99a48c30dcd6b4ab064f1b238bb691ec2730"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/kitchen.snbt"
@@ -54,7 +54,7 @@ hash = "36056fc83174964d5db0f61b1d8c5ce373c8ba5cec24c02bdea4dd5b0a6517ad"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "1e72a19cd14ed1b9db3e566bda79601bb0866b16eaf3143b12777714aeb76fd0"
+hash = "45126fc935b2cb4ddec3e541b0d4d36fde6992adc55dfa20dfe2647d9c1cfa4f"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/common.snbt"
@@ -67,6 +67,10 @@ hash = "ad6d5c389a11cbcd3275a61d10bb33bf30a9719d6103d2229ad28e23ed4058e6"
 [[files]]
 file = "config/ftbquests/quests/reward_tables/rare.snbt"
 hash = "b20f4fae80fa41a630af1edb6545a45a90dfaa2aacbb45a30fbc6ed19d07c613"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/relic.snbt"
+hash = "62d54b02ac822c8478e12cc9be3813662596e91e3cfd9494f566e14e1fe1ade9"
 
 [[files]]
 file = "config/inventoryprofilesnext/inventoryprofiles.json"
@@ -217,6 +221,18 @@ file = "kubejs/assets/kubejs/textures/models/armor/bronze_layer_2.png"
 hash = "675125b4b510c7b6be73fa33603ba9c3ad5a926c0073c671eb7f1d3c98cd83d9"
 
 [[files]]
+file = "kubejs/data/ages/loot_modifiers/relics/yung_dungeons.json"
+hash = "867b93c22a19c4c4e97a4bbfa93099ed04b6f240f2479006c97cf3b037e0cd49"
+
+[[files]]
+file = "kubejs/data/ages/loot_modifiers/relics/yung_nether_dungeons.json"
+hash = "267c3f398834333b6ce30c4ebe0312ef8952ff10c765015b8cb92cd4f515ae7a"
+
+[[files]]
+file = "kubejs/data/ages/loot_modifiers/relics/yung_strongholds.json"
+hash = "70f7347d0a6519d88293ad0be5c9f238f53656984d848e40cbde285036622990"
+
+[[files]]
 file = "kubejs/data/ages/painting_variant/first_friend.json"
 hash = "bd327b82f2de04c40b77cdd97b1526e4dd810bb84175b95b4fcede47b5286eb9"
 
@@ -297,6 +313,10 @@ file = "kubejs/data/minecraft/tags/painting_variant/placeable.json"
 hash = "700fc92cd26af7e7c3e749d3a794c7a82a6b7c3c7b74483ae2fc1d7972004d67"
 
 [[files]]
+file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
+hash = "66e11d872e70c14c3a42d9b01e816a6831a98bb9aae4b671d940cf690ab87378"
+
+[[files]]
 file = "kubejs/server_scripts/age_locks.js"
 hash = "80b6656c87c7cc1499ade09a102c04a62a24fd7556ecd59cd44019472c2a922b"
 
@@ -330,6 +350,11 @@ hash = "c27616c646166649bf06c60dda87bcf25481d16dd49fd948246d43315bd9d465"
 metafile = true
 
 [[files]]
+file = "mods/accessories-neoforge-1-1-0-beta-54-1-21-1.pw.toml"
+hash = "7702b55bb12dc0df1a3c5b209d3255e1ddeb0eb696fe2b067b5b320826b08608"
+metafile = true
+
+[[files]]
 file = "mods/amendments-1-21-2-2-7-neoforge.pw.toml"
 hash = "1f9521196a75b87ae5c9c8e7955f9761fa41d92e9d13660304d8df96ab24b95a"
 metafile = true
@@ -347,6 +372,11 @@ metafile = true
 [[files]]
 file = "mods/architectury-13-0-8-neoforge.pw.toml"
 hash = "b564fce6cf82663276510cc15a675c419744173ce129fcdcb533dd9d987ff869"
+metafile = true
+
+[[files]]
+file = "mods/artifacts-neoforge-13-2-5.pw.toml"
+hash = "c4aa8e2cca84c2ed03ddeb3e72e12ee887d04e3551c56e3277ac821350db1e49"
 metafile = true
 
 [[files]]
@@ -585,6 +615,11 @@ hash = "9aedaa992b64a623e0c8d39b8c25a4d07166a10138ec3d9a342d01e3c75988fe"
 metafile = true
 
 [[files]]
+file = "mods/owo-lib-neoforge-0-12-15-6-beta-1-1-21.pw.toml"
+hash = "74777623da6e65f49128359328319e8e6c72efdce249f998fb40600d52c0a7b0"
+metafile = true
+
+[[files]]
 file = "mods/pandalib-neoforge-mc1-21-0-5-2-snapshot.pw.toml"
 hash = "9f23eb3d65197fee2c77781926de94626dcd2e57195aed18e5158a6d49975975"
 metafile = true
@@ -655,9 +690,8 @@ hash = "c52d39b6aa9b18ecfa53033ce3aad3ce23e2a3f9610931442f2a7be5ad5e79b6"
 metafile = true
 
 [[files]]
-file = "mods/tfmg-1-21-1-1-3-2a-community.pw.toml"
-hash = "cfc66bdace1fec9ef62c3b5bd0e7ff0b12d0bdd97c953f556aaa35efc41b613d"
-metafile = true
+file = "mods/tfmg-1.21.1-1.3.2a-community-tallstove.jar"
+hash = "bfcdf47bef0cba25b5fbb88a654f43f17cc5ee234449ff48b7a2fac1dfca05fc"
 
 [[files]]
 file = "mods/toastcontrol-1-21-1-9-0-1.pw.toml"

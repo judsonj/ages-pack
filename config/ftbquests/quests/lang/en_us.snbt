@@ -545,6 +545,7 @@
 	quest.7F0FB64E3E439240.quest_desc: ["Put water in front of a fan and the air carries a mist. Items blown through the mist are washed, and some turn into new things. Wool loses its dye, and flour becomes dough.", "Place a fan so it blows through &6water&r, then drop an item into the stream. Dough, for one, comes from &6Wheat Flour&r washed this way. Check the recipe viewer for the full list in your pack.", "Tip: the items travel along the air, so catch them in a basin or on a belt at the end."]
 	quest.7F0FB64E3E439240.quest_subtitle: "Water in front of the fan washes the world."
 	quest.7F0FB64E3E439240.title: "Processing by Particle"
+	reward_table.06E40C07E40E2247.title: "Relic Cache"
 	reward_table.2828F94F33A092AF.title: "Epic Loot Bag"
 	reward_table.4D21E7414940E717.title: "Rare Loot Bag"
 	reward_table.7993104BCF29421E.title: "Common Loot Bag"

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "entries": [
+    "ages:relics/yung_dungeons",
+    "ages:relics/yung_nether_dungeons",
+    "ages:relics/yung_strongholds"
+  ]
+}
