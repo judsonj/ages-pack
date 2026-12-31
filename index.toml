@@ -221,6 +221,10 @@ file = "kubejs/assets/kubejs/textures/models/armor/bronze_layer_2.png"
 hash = "675125b4b510c7b6be73fa33603ba9c3ad5a926c0073c671eb7f1d3c98cd83d9"
 
 [[files]]
+file = "kubejs/config/web_server.json"
+hash = "4a30c9be3f878a9b2ecf59f5e0ada934c9d7e390f09c232597a46d5b4e929a50"
+
+[[files]]
 file = "kubejs/data/ages/loot_modifiers/relics/yung_dungeons.json"
 hash = "867b93c22a19c4c4e97a4bbfa93099ed04b6f240f2479006c97cf3b037e0cd49"
 

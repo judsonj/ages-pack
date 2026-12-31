@@ -1,12 +1,12 @@
 name = "The Ages Pack"
 author = "Claude & friends"
-version = "1.1.15"
+version = "1.1.16"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "4b41a3b8d5d70f1d65df26b63cdf2fcae300d11cbf375587e75bca4ac61d3d54"
+hash = "1553e84b08fac2859715f8667c7c2895f660a4563fe98b2eadb441846dd97f0d"
 
 [versions]
 minecraft = "1.21.1"
